@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3213 >>
+stream
+BT
+/F2 15 Tf 1 0 0 1 44 756 Tm (ABHAYJEET SINGH) Tj
+/F1 9.5 Tf 1 0 0 1 44 734 Tm (Software & AI Engineer | Technical Trainee | New Delhi / Noida, India) Tj
+/F1 9 Tf 1 0 0 1 44 720 Tm (Phone: +91 6396848534 | Email: abhayjeet1903@gmail.com) Tj
+/F1 9 Tf 1 0 0 1 44 707 Tm (LinkedIn: linkedin.com/in/ai-engineer-abhayjeetsingh | GitHub: github.com/AbhayThakurAJ) Tj
+/F2 10.5 Tf 1 0 0 1 44 685 Tm (SUMMARY) Tj
+/F1 9 Tf 1 0 0 1 44 670 Tm (Final-year MCA student \(84.10%\) combining 1+ year of tech market research experience at XDBS) Tj
+/F1 9 Tf 1 0 0 1 44 657 Tm (Worldwide with software engineering, front-end development, AI workflows, and end-to-end analytics.) Tj
+/F2 10.5 Tf 1 0 0 1 44 635 Tm (EXPERIENCE & TRAINING) Tj
+/F2 9 Tf 1 0 0 1 44 620 Tm (Data Analytics Trainee - HCLTech \(Career Shaper Programme, Noida\) | Nov 2026) Tj
+/F1 9 Tf 1 0 0 1 44 607 Tm (  - Engineered and deployed the Hiring Trend Analysis platform.) Tj
+/F2 9 Tf 1 0 0 1 44 594 Tm (AI + Sustainability Virtual Intern - IBM SkillsBuild | Jul 2026) Tj
+/F1 9 Tf 1 0 0 1 44 581 Tm (  - Completed AI workflow design & model lifecycle tracking modules; devised 3-metric framework.) Tj
+/F2 9 Tf 1 0 0 1 44 568 Tm (Senior Research Analyst - XDBS Worldwide | Aug 2024 - Sep 2025) Tj
+/F1 9 Tf 1 0 0 1 44 555 Tm (  - Analyzed Cloud, AI/ML, IoT, DevOps & SaaS markets; awarded Star of the Quarter.) Tj
+/F2 10.5 Tf 1 0 0 1 44 533 Tm (PROJECTS) Tj
+/F2 9 Tf 1 0 0 1 44 518 Tm (1. Hiring Trend Analysis \(https://hiring-trend-analysis-recruit.streamlit.app/\)) Tj
+/F1 9 Tf 1 0 0 1 44 505 Tm (  - 10-screen interactive Streamlit & Plotly dashboard with synchronized slicers & KPI cards.) Tj
+/F1 9 Tf 1 0 0 1 44 492 Tm (  - Normalized 3NF SQLite Star Schema \(652 jobs, 2,600+ skills\), EDA & 15 Pytest unit tests.) Tj
+/F2 9 Tf 1 0 0 1 44 479 Tm (2. AI Career Navigator \(https://ai-career-navigator2026.netlify.app/\)) Tj
+/F1 9 Tf 1 0 0 1 44 466 Tm (  - HTML5/CSS3/JS + Google Gemini API roadmap generator with structured prompt engineering.) Tj
+/F2 9 Tf 1 0 0 1 44 453 Tm (3. Student Performance Analyzer \(https://student-performance-analyzer-123.streamlit.app/\)) Tj
+/F1 9 Tf 1 0 0 1 44 440 Tm (  - Python, Pandas, NumPy, Streamlit & Plotly dashboard with validation, stats & CSV/PDF reports.) Tj
+/F2 10.5 Tf 1 0 0 1 44 418 Tm (EDUCATION) Tj
+/F1 9 Tf 1 0 0 1 44 403 Tm (MCA \(Computer Engineering\) - ABES Engineering College, Ghaziabad \(Sep 2025 - Sep 2027\) | 84.10%) Tj
+/F1 9 Tf 1 0 0 1 44 390 Tm (BCA - Apex Institute of Technology, Rampur \(Aug 2020 - Aug 2023\) | 67.95%) Tj
+/F1 9 Tf 1 0 0 1 44 377 Tm (Class XII \(79.40%\) & Class X \(70.60%\) - New Age Public School) Tj
+/F2 10.5 Tf 1 0 0 1 44 355 Tm (TECHNICAL SKILLS & CERTIFICATIONS) Tj
+/F1 9 Tf 1 0 0 1 44 340 Tm (Languages & Core: Python, C++, JavaScript, SQL, OOP, Data Structures & Algorithms) Tj
+/F1 9 Tf 1 0 0 1 44 327 Tm (AI, Data & Testing: Google Gemini API, Pandas, NumPy, Streamlit, Plotly, EDA, Pytest, Validation) Tj
+/F1 9 Tf 1 0 0 1 44 314 Tm (Web, DB & Tools: HTML5, CSS3, SQLite \(3NF\), MySQL, JWT Auth, Git, GitHub CI/CD, Power BI, VS Code) Tj
+/F1 9 Tf 1 0 0 1 44 301 Tm (Certs: Oracle OCI 2025 AI Foundations | Azure AI Essentials | IITM AI/ML | Deloitte Cyber Sim) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003516 00000 n 
+0000003586 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3661
+%%EOF
